@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Weekly commercial dashboard &middot; week 48/2026</title>
+<style>
+  :root { --ink:#1c2430; --muted:#6b7787; --line:#e3e8ef; --accent:#2f6f6b; --pos:#1f7a4d; --neg:#b3402f; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:32px 40px; font:15px/1.5 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+         color:var(--ink); background:#f7f9fb; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:var(--muted); margin-bottom:24px; }
+  .cards { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:28px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:8px; padding:14px 18px; min-width:170px; }
+  .card .k { color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.04em; }
+  .card .v { font-size:24px; font-weight:600; margin-top:4px; }
+  .card .d { font-size:13px; margin-top:2px; }
+  .pos { color:var(--pos); } .neg { color:var(--neg); }
+  section { background:#fff; border:1px solid var(--line); border-radius:8px; padding:18px 20px; margin-bottom:20px; }
+  section h2 { font-size:14px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); margin:0 0 14px; }
+  .bar-row { display:flex; align-items:center; gap:10px; margin-bottom:6px; }
+  .bar-label { width:96px; color:var(--muted); font-size:13px; }
+  .bar { height:14px; background:var(--accent); border-radius:3px; }
+  .bar-value { font-size:13px; color:var(--muted); }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:500; font-size:12px; text-transform:uppercase; letter-spacing:.04em; }
+  td:last-child, th:last-child { text-align:right; }
+  .cols { display:flex; gap:20px; }
+  .cols section { flex:1; }
+  ul { margin:0; padding-left:18px; }
+  footer { color:var(--muted); font-size:12px; margin-top:8px; }
+</style>
+</head>
+<body>
+  <h1>Weekly commercial dashboard</h1>
+  <div class="sub">Week 48/2026 &middot; all figures synthetic sample data</div>
+
+  <div class="cards">
+    <div class="card"><div class="k">Revenue</div><div class="v">11,905</div>
+      <div class="d">week on week <span class="pos">+5.9%</span></div></div>
+    <div class="card"><div class="k">Units</div><div class="v">1,348</div>
+      <div class="d">week on week <span class="pos">+12.4%</span></div></div>
+    <div class="card"><div class="k">Gross margin</div><div class="v">33.4%</div>
+      <div class="d">last year 33.3%</div></div>
+    <div class="card"><div class="k">Year on year</div><div class="v">+32.1%</div>
+      <div class="d">same week 48/2025</div></div>
+  </div>
+
+  <section>
+    <h2>Revenue by week</h2>
+      <div class="bar-row"><span class="bar-label">39/26</span><span class="bar" style="width:74.3%"></span><span class="bar-value">12,442</span></div>
+      <div class="bar-row"><span class="bar-label">40/26</span><span class="bar" style="width:100.0%"></span><span class="bar-value">16,750</span></div>
+      <div class="bar-row"><span class="bar-label">41/26</span><span class="bar" style="width:64.1%"></span><span class="bar-value">10,734</span></div>
+      <div class="bar-row"><span class="bar-label">42/26</span><span class="bar" style="width:69.2%"></span><span class="bar-value">11,592</span></div>
+      <div class="bar-row"><span class="bar-label">43/26</span><span class="bar" style="width:66.1%"></span><span class="bar-value">11,066</span></div>
+      <div class="bar-row"><span class="bar-label">44/26</span><span class="bar" style="width:65.5%"></span><span class="bar-value">10,974</span></div>
+      <div class="bar-row"><span class="bar-label">45/26</span><span class="bar" style="width:66.7%"></span><span class="bar-value">11,173</span></div>
+      <div class="bar-row"><span class="bar-label">46/26</span><span class="bar" style="width:52.0%"></span><span class="bar-value">8,718</span></div>
+      <div class="bar-row"><span class="bar-label">47/26</span><span class="bar" style="width:67.1%"></span><span class="bar-value">11,241</span></div>
+      <div class="bar-row"><span class="bar-label">48/26</span><span class="bar" style="width:71.1%"></span><span class="bar-value">11,905</span></div>
+  </section>
+
+  <div class="cols">
+    <section>
+      <h2>Moved up</h2>
+      <table><tr><th>SKU</th><th>Last week</th><th>This week</th><th>Change</th></tr>
+<tr><td>SKU-4007</td><td>1,029</td><td>4,080</td><td class='pos'>3,050</td></tr>
+<tr><td>SKU-4004</td><td>477</td><td>1,354</td><td class='pos'>877</td></tr>
+<tr><td>SKU-4002</td><td>468</td><td>546</td><td class='pos'>78</td></tr>
+      </table>
+    </section>
+    <section>
+      <h2>Moved down</h2>
+      <table><tr><th>SKU</th><th>Last week</th><th>This week</th><th>Change</th></tr>
+<tr><td>SKU-4006</td><td>3,178</td><td>1,950</td><td class='neg'>-1,228</td></tr>
+<tr><td>SKU-4001</td><td>1,971</td><td>934</td><td class='neg'>-1,037</td></tr>
+<tr><td>SKU-4005</td><td>3,435</td><td>2,660</td><td class='neg'>-775</td></tr>
+      </table>
+    </section>
+  </div>
+
+  <section>
+    <h2>Category mix</h2>
+    <table><tr><th>Category</th><th>Revenue</th><th>Share</th><th>Share change</th></tr>
+<tr><td>Equipment</td><td>6,030</td><td>51%</td><td class='pos'>+13.2%</td></tr>
+<tr><td>Emergency</td><td>2,660</td><td>22%</td><td class='neg'>-8.2%</td></tr>
+<tr><td>Wound care</td><td>1,632</td><td>14%</td><td class='pos'>+4.9%</td></tr>
+<tr><td>Consumables</td><td>1,480</td><td>12%</td><td class='neg'>-9.3%</td></tr>
+<tr><td>Diagnostics</td><td>102</td><td>1%</td><td class='neg'>-0.6%</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Accounts that went quiet</h2>
+    <ul>
+<li>ACCT-004 &middot; last 8 weeks 5,114</li>
+<li>ACCT-011 &middot; last 8 weeks 4,617</li>
+<li>ACCT-016 &middot; last 8 weeks 2,262</li>
+    </ul>
+  </section>
+
+  <footer>Generated by build_dashboard.py from orders.csv. Synthetic sample data.</footer>
+</body>
+</html>
