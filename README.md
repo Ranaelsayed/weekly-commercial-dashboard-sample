@@ -28,7 +28,7 @@ Python 3 standard library only. Open `dashboard.html` in a browser.
 ## Sample output
 
 ```
-Week 48/2026: revenue 11,905 (+5.9% WoW, +32.1% YoY), margin 33.4%
+Week 48/2026: revenue 6,515 (+12.6% WoW, +37.1% YoY), margin 33.3%
 Wrote dashboard.html and summary.md
 ```
 
